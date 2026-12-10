@@ -49,11 +49,13 @@ Pkg.Registry.add(Pkg.RegistrySpec(url="https://github.com/Flooty-org/FlootyRegis
 
 ## Registered packages
 
-17 packages, all version `0.1.0`:
+26 packages, all version `0.1.0`:
 
 Flooty, FlootyAbstract, FlootyAgents, FlootyBase, FlootyCompute,
-FlootyContextManager, FlootyCore, FlootyDaemon, FlootyHub, FlootyLlamaCpp,
-FlootyPTYLayer, FlootyPermissions, FlootyREPLBridge, FlootySessions,
-FlootyStreams, FlootyWebSockets, FlootyWorkspaces.
+FlootyContextManager, FlootyCore, FlootyDaemon, FlootyEditor, FlootyFileSystem,
+FlootyFileTree, FlootyHub, FlootyLayout, FlootyLlamaCpp, FlootyMCP, FlootyPDF,
+FlootyPTYLayer, FlootyPermissions, FlootyPersistence, FlootyREPLBridge,
+FlootySessions, FlootyStreams, FlootyTypst, FlootyWebViews, FlootyWebSockets,
+FlootyWorkspaces.
 
 `FlootyHubCopy` is intentionally excluded — it has the same UUID as FlootyHub.
