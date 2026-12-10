@@ -4,5 +4,6 @@ repo = "file:///home/arhik/git/FlootyRegistry.git"
 description = "Flooty local Julia packages"
 
 [packages]
+3ce61351-72ed-44ec-8032-8eb5e2b0efae = { name = "FlootyCore", path = "F/FlootyCore" }
 95131ab9-a123-4051-ae3d-83b8b4e06cf9 = { name = "FlootyAgents", path = "F/FlootyAgents" }
 f23c263a-7713-48d6-a8d5-20503197809c = { name = "FlootyContextManager", path = "F/FlootyContextManager" }
