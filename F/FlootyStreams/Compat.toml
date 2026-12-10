@@ -1,0 +1,7 @@
+[0]
+Base64 = "1.11.0-1"
+Dates = "1.11.0-1"
+HTTP = "1.11.0-1"
+OrderedCollections = "1.8.1-1"
+StructUtils = "2.12.0-2"
+Test = "1.11.0-1"
