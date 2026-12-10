@@ -11,6 +11,7 @@ description = "Flooty local Julia packages"
 576ef5c0-6962-46fa-8aa9-095d196e482f = { name = "FlootyPDF", path = "F/FlootyPDF" }
 5774a45d-c667-4aa8-ac75-c3f4023015db = { name = "FlootyMCP", path = "F/FlootyMCP" }
 6174e9c5-3b68-4377-bc3a-426e3f12d78b = { name = "FlootyStreams", path = "F/FlootyStreams" }
+74e97f80-0c3e-4f71-a3df-a472ecd08ebf = { name = "FlootyTypst", path = "F/FlootyTypst" }
 7c1d8f2a-4b6e-4f1a-9c2d-2e5f6a7b8c9d = { name = "FlootyDaemon", path = "F/FlootyDaemon" }
 7f3d9a2e-8c41-4b57-9d6f-a1e2f3b4c5d6 = { name = "FlootyREPLBridge", path = "F/FlootyREPLBridge" }
 8d9f2a1c-7e3b-4c5d-a6b7-8c9d0e1f2a3b = { name = "FlootyWebSockets", path = "F/FlootyWebSockets" }
