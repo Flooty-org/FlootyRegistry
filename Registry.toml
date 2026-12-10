@@ -22,6 +22,7 @@ a102ac74-dd30-45cb-bc4c-465fcdc18c77 = { name = "FlootyLayout", path = "F/Flooty
 ae1d65f3-ba2e-4e13-945f-4864448a7f29 = { name = "FlootyFileSystem", path = "F/FlootyFileSystem" }
 b18a79ae-3e71-4ab7-b354-dc69cbddb738 = { name = "FlootyWebViews", path = "F/FlootyWebViews" }
 bb696aea-d332-4193-b638-9772a39ae69b = { name = "FlootyPermissions", path = "F/FlootyPermissions" }
+bd5eff7c-ac4b-439b-9a20-ee82cdbfd3d4 = { name = "WebUI", path = "W/WebUI" }
 c0f5e403-be71-47de-97d4-a4cb00cf4b64 = { name = "FlootyLlamaCpp", path = "F/FlootyLlamaCpp" }
 c5102509-7890-4b11-b871-c99182d1d95f = { name = "FlootyPTYLayer", path = "F/FlootyPTYLayer" }
 c6a93525-8e48-4f82-b680-707338322753 = { name = "FlootyCompute", path = "F/FlootyCompute" }
