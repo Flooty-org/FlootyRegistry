@@ -32,8 +32,8 @@ Register an updated package version:
 using LocalRegistry
 LocalRegistry.register("$HOME/.julia/dev/FlootyStreams";
                        registry = "FlootyRegistry", push = true,
-                       gitconfig = Dict("user.name" => "arhik",
-                                        "user.email" => "arhik@local"))
+                       gitconfig = Dict("user.name" => "Flooty",
+                                        "user.email" => "flooty@example.com"))
 ```
 
 `Project.toml` must have a new `version` and the package repo must be clean.
