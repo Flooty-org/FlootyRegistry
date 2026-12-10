@@ -7,6 +7,7 @@ description = "Flooty local Julia packages"
 3ce61351-72ed-44ec-8032-8eb5e2b0efae = { name = "FlootyCore", path = "F/FlootyCore" }
 508710d8-3e3a-4883-b65f-5cbb141de57d = { name = "FlootyHub", path = "F/FlootyHub" }
 7c1d8f2a-4b6e-4f1a-9c2d-2e5f6a7b8c9d = { name = "FlootyDaemon", path = "F/FlootyDaemon" }
+7f3d9a2e-8c41-4b57-9d6f-a1e2f3b4c5d6 = { name = "FlootyREPLBridge", path = "F/FlootyREPLBridge" }
 95131ab9-a123-4051-ae3d-83b8b4e06cf9 = { name = "FlootyAgents", path = "F/FlootyAgents" }
 c0f5e403-be71-47de-97d4-a4cb00cf4b64 = { name = "FlootyLlamaCpp", path = "F/FlootyLlamaCpp" }
 f23c263a-7713-48d6-a8d5-20503197809c = { name = "FlootyContextManager", path = "F/FlootyContextManager" }
