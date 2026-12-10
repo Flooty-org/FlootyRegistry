@@ -15,6 +15,7 @@ description = "Flooty local Julia packages"
 8eaee756-10f8-4ffe-a99b-aa996c0071ce = { name = "FlootyWorkspaces", path = "F/FlootyWorkspaces" }
 95131ab9-a123-4051-ae3d-83b8b4e06cf9 = { name = "FlootyAgents", path = "F/FlootyAgents" }
 963c42d5-230d-4615-aa6e-0698ef3b700d = { name = "FlootySessions", path = "F/FlootySessions" }
+ae1d65f3-ba2e-4e13-945f-4864448a7f29 = { name = "FlootyFileSystem", path = "F/FlootyFileSystem" }
 bb696aea-d332-4193-b638-9772a39ae69b = { name = "FlootyPermissions", path = "F/FlootyPermissions" }
 c0f5e403-be71-47de-97d4-a4cb00cf4b64 = { name = "FlootyLlamaCpp", path = "F/FlootyLlamaCpp" }
 c5102509-7890-4b11-b871-c99182d1d95f = { name = "FlootyPTYLayer", path = "F/FlootyPTYLayer" }
