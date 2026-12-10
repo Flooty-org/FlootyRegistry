@@ -30,7 +30,7 @@ Register an updated package version:
 
 ```julia
 using LocalRegistry
-LocalRegistry.register("/home/arhik/.julia/dev/FlootyStreams";
+LocalRegistry.register("$HOME/.julia/dev/FlootyStreams";
                        registry = "FlootyRegistry", push = true,
                        gitconfig = Dict("user.name" => "arhik",
                                         "user.email" => "arhik@local"))
