@@ -4,6 +4,7 @@ repo = "https://github.com/Flooty-org/FlootyRegistry.git"
 description = "Flooty local Julia packages"
 
 [packages]
+0b918cbc-448e-4084-9414-955a0e2ffd8a = { name = "FlootyEditor", path = "F/FlootyEditor" }
 3ce61351-72ed-44ec-8032-8eb5e2b0efae = { name = "FlootyCore", path = "F/FlootyCore" }
 3f9c7a51-8e2d-4b6a-9f4e-7c1d5a8b2e93 = { name = "Flooty", path = "F/Flooty" }
 508710d8-3e3a-4883-b65f-5cbb141de57d = { name = "FlootyHub", path = "F/FlootyHub" }
