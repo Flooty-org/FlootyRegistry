@@ -1,6 +1,6 @@
 name = "FlootyRegistry"
 uuid = "5c5438a7-e96d-4f54-a047-e8238603ddbd"
-repo = "file:///home/arhik/git/FlootyRegistry.git"
+repo = "https://github.com/Flooty-org/FlootyRegistry.git"
 description = "Flooty local Julia packages"
 
 [packages]

@@ -5,20 +5,17 @@ Local Julia package registry for the Flooty packages. Created with
 
 ## Status
 
-This is a **local-only** registry. Its upstream is a bare git repo at:
+This registry is hosted at:
 
 ```
-file:///home/arhik/git/FlootyRegistry.git
+https://github.com/Flooty-org/FlootyRegistry.git
 ```
 
-The package entries point at expected organization URLs:
+Package entries point at:
 
 ```
-https://github.com/Flooty/<Package>.git
+https://github.com/Flooty-org/<Package>.git
 ```
-
-Those GitHub repositories do not exist yet. Creating the `Flooty` GitHub
-organization and repos, then pushing the local package repos, is the next step.
 
 ## Use on this machine
 
@@ -43,36 +40,11 @@ LocalRegistry.register("/home/arhik/.julia/dev/FlootyStreams";
 
 ## Use on another device (local checkout)
 
-If you copy the bare repo and package repos to the same paths, add the registry:
+Add the registry on another device:
 
 ```julia
 using Pkg
-Pkg.Registry.add("file:///home/arhik/git/FlootyRegistry.git")
-```
-
-For a different path, change the URL accordingly.
-
-## Move to GitHub
-
-Once the `Flooty` organization and empty repositories exist:
-
-```sh
-git -C ~/.julia/registries/FlootyRegistry remote set-url origin \
-    https://github.com/Flooty/FlootyRegistry.git
-git -C ~/.julia/registries/FlootyRegistry push -u origin master
-```
-
-For each package repo:
-
-```sh
-git -C ~/.julia/dev/<Package> push -u origin master
-```
-
-Then on other devices:
-
-```julia
-using Pkg
-Pkg.Registry.add("https://github.com/Flooty/FlootyRegistry.git")
+Pkg.Registry.add("https://github.com/Flooty-org/FlootyRegistry.git")
 ```
 
 ## Registered packages
