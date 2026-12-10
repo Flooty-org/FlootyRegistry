@@ -32,4 +32,5 @@ d7457f72-71a4-4f9c-bcc7-a89b19590879 = { name = "FlootyBase", path = "F/FlootyBa
 e0f0ccce-b71f-4aa2-813c-7b03f6beb6e8 = { name = "NamedPorts", path = "N/NamedPorts" }
 f23c263a-7713-48d6-a8d5-20503197809c = { name = "FlootyContextManager", path = "F/FlootyContextManager" }
 f3f16f31-6b9b-4059-9a3c-102efd888099 = { name = "FlootyFileTree", path = "F/FlootyFileTree" }
+f70f86da-aae1-4976-8723-c6a049878ee8 = { name = "WebUI_jll", path = "jll/W/WebUI_jll" }
 fef2fbbe-16ef-428b-8433-3c3d4a0a1e42 = { name = "FlootyPersistence", path = "F/FlootyPersistence" }
