@@ -10,6 +10,7 @@ description = "Flooty local Julia packages"
 6174e9c5-3b68-4377-bc3a-426e3f12d78b = { name = "FlootyStreams", path = "F/FlootyStreams" }
 7c1d8f2a-4b6e-4f1a-9c2d-2e5f6a7b8c9d = { name = "FlootyDaemon", path = "F/FlootyDaemon" }
 7f3d9a2e-8c41-4b57-9d6f-a1e2f3b4c5d6 = { name = "FlootyREPLBridge", path = "F/FlootyREPLBridge" }
+8d9f2a1c-7e3b-4c5d-a6b7-8c9d0e1f2a3b = { name = "FlootyWebSockets", path = "F/FlootyWebSockets" }
 95131ab9-a123-4051-ae3d-83b8b4e06cf9 = { name = "FlootyAgents", path = "F/FlootyAgents" }
 963c42d5-230d-4615-aa6e-0698ef3b700d = { name = "FlootySessions", path = "F/FlootySessions" }
 bb696aea-d332-4193-b638-9772a39ae69b = { name = "FlootyPermissions", path = "F/FlootyPermissions" }

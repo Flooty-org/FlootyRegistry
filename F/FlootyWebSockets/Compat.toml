@@ -1,0 +1,7 @@
+[0]
+Dates = "1.11.0-1"
+FlootyStreams = "0.1"
+HTTP = "1.10.0-1"
+JSON = "1"
+StructUtils = "2.12.0-2"
+UUIDs = "1.11.0-1"
